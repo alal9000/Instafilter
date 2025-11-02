@@ -4,17 +4,15 @@
 //
 //  Created by Aaron Lal on 28/10/2025.
 //
-
+import StoreKit
 import SwiftUI
 
 struct ContentView: View {
+    @Environment(\.requestReview) var requestReview
     var body: some View {
-        let example = Image(.images)
-        
-        ShareLink(item: example, preview: SharePreview("Singapore Airport", image: example)) {
-            Label("Click to share", systemImage: "airplane")
+        Button("Request Review") {
+            requestReview()
         }
-        
     }
 }
 
