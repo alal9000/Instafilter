@@ -36,7 +36,7 @@ struct ContentView: View {
                             .resizable()
                             .scaledToFit()
                     } else {
-                        ContentUnavailableView("No picture", systemImage: "photo.badge.plus", description: Text("Tap to import a picture"))
+                        ContentUnavailableView("No picture available", systemImage: "photo.badge.plus", description: Text("Tap to import a picture"))
                     }
                 }
                 .buttonStyle(.plain)
